@@ -33,6 +33,7 @@ Lines marked `UNCONFIRMED` are not approved yet.
 - Home air leakage diagnostics (renamed from "Home Energy Audits", owner, 2026-10-30, issue #37)
 - Energy efficiency consultation (owner, 2026-10-28, issue #17)
 - ERI scores (owner, 2026-10-21): Energy Rating Index scores, including HERS Index scores, calculated under ANSI/RESNET/ICC 301. Used for: energy code compliance via the ERI path (WSEC in Washington; IECC in Idaho), HERS Index scores, builder marketing, utility/tax incentive programs requiring an ERI or HERS Index score. Result: ERI / HERS Index score.
+- Radon testing (owner, 2026-12-09, issue #83): new service section. Performed over a 48-hour test using calibrated RadonEye Pro equipment. Site text: "We perform radon testing over a 48-hour test period using calibrated RadonEye Pro equipment." No standard, units, action levels, or pricing approved for radon.
 - (Energy Star tests: owner offers these but said "don't mention Energy Star for now", 2026-10-21. Keep ENERGY STAR off the site entirely until the owner says otherwise.)
 
 ## Service descriptions and details shown on the site (approved by owner, 2026-10-21)

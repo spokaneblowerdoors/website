@@ -136,6 +136,16 @@ export const services: Service[] = [
       'Air leakage diagnostics for existing homes in North Idaho and Eastern Washington. Blower door, thermal imaging, smoke guns. 509-903-8595.',
   },
   {
+    slug: 'radon-testing',
+    name: 'Radon Testing',
+    cardText: 'Radon testing performed over a 48-hour test period using calibrated RadonEye Pro equipment.',
+    short: 'We perform radon testing over a 48-hour test period using calibrated RadonEye Pro equipment.',
+    body: [],
+    title: 'Radon Testing | Spokane Blower Doors',
+    description:
+      'Radon testing over a 48-hour test using calibrated RadonEye Pro equipment. North Idaho and Eastern Washington. 509-903-8595.',
+  },
+  {
     slug: 'energy-efficiency-consultation',
     name: 'Energy Efficiency Consultation',
     cardText:
