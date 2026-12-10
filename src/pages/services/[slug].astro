@@ -48,6 +48,12 @@ const others = services.filter((s) => s.slug !== service.slug);
         />
       )}
       {service.body.map((p) => <p>{p}</p>)}
+      {service.sections?.map((sec) => (
+        <>
+          <h2>{sec.heading}</h2>
+          {sec.paragraphs.map((p) => <p>{p}</p>)}
+        </>
+      ))}
       {service.slug === 'energy-efficiency-consultation' && (
         <div class="photo-pair">
           <Image src={pinkInsulation} alt="Wall framing with pink insulation installed between the studs" width={260} densities={[1, 2]} />
