@@ -191,8 +191,8 @@ export const services: Service[] = [
       'Whether you’re building, buying, selling, or just want peace of mind for your family, a radon test is a simple, affordable way to protect the air you breathe every day.',
       'Schedule your radon test today.',
     ],
-    title: 'Radon Testing | Spokane Blower Doors',
+    title: 'Radon Testing Spokane | Spokane Blower Doors',
     description:
-      'Radon testing over a 48-hour test using calibrated RadonEye Pro equipment. North Idaho and Eastern Washington. 509-903-8595.',
+      'Radon testing over a 48-hour test with calibrated RadonEye Pro equipment, for homes in North Idaho and Eastern Washington. 509-903-8595.',
   },
 ];
