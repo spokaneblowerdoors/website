@@ -39,6 +39,7 @@ export type Service = {
   cardName?: string;
   cardText?: string;
   body: string[];
+  sections?: { heading: string; paragraphs: string[] }[];
   expectHeading?: string;
   expect?: string[];
   closing?: string[];
@@ -156,5 +157,42 @@ export const services: Service[] = [
     title: 'Energy Efficiency Consultation | Spokane Blower Doors',
     description:
       'Energy consultation for builders from framing to final: code compliance planning and pre-drywall checks. 509-903-8595.',
+  },
+  {
+    slug: 'radon-testing',
+    name: 'Radon Testing',
+    cardText: 'Radon testing performed over a 48-hour test period using calibrated RadonEye Pro equipment.',
+    short: 'We perform radon testing over a 48-hour test period using calibrated RadonEye Pro equipment.',
+    body: [
+      'Radon is a naturally occurring radioactive gas that seeps up from the soil and into homes through foundation cracks, slab gaps, sump pits and crawlspaces. You can’t see it, smell it or taste it, so testing is the only way to know if your home has a problem.',
+    ],
+    sections: [
+      {
+        heading: 'Why it matters',
+        paragraphs: [
+          'Radon is the leading cause of lung cancer among non-smokers and the second leading cause overall. The Inland Northwest is a known high-radon area, and levels can vary a lot from one house to the next, even on the same street. New homes, old homes, homes with basements and homes without can all have elevated levels.',
+        ],
+      },
+      {
+        heading: 'Building new? A radon test is required.',
+        paragraphs: [
+          'Spokane, Stevens and Pend Oreille counties are designated high-radon areas. A radon test is required on new homes there before a Certificate of Occupancy can be issued. We’ll get your test done and your results delivered fast, so your project stays on schedule.',
+        ],
+      },
+    ],
+    expectHeading: 'What we do',
+    expect: [
+      'Place a professional radon monitor in the lowest livable level of your home.',
+      'Collect continuous readings over the testing period.',
+      'Give you a clear report with your average radon level and how it compares to the EPA action level of 4 pCi/L.',
+      'Explain your next steps if your levels are high.',
+    ],
+    closing: [
+      'Whether you’re building, buying, selling, or just want peace of mind for your family, a radon test is a simple, affordable way to protect the air you breathe every day.',
+      'Schedule your radon test today.',
+    ],
+    title: 'Radon Testing | Spokane Blower Doors',
+    description:
+      'Radon testing over a 48-hour test using calibrated RadonEye Pro equipment. North Idaho and Eastern Washington. 509-903-8595.',
   },
 ];
