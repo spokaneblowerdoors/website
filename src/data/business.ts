@@ -136,16 +136,6 @@ export const services: Service[] = [
       'Air leakage diagnostics for existing homes in North Idaho and Eastern Washington. Blower door, thermal imaging, smoke guns. 509-903-8595.',
   },
   {
-    slug: 'radon-testing',
-    name: 'Radon Testing',
-    cardText: 'Radon testing performed over a 48-hour test period using calibrated RadonEye Pro equipment.',
-    short: 'We perform radon testing over a 48-hour test period using calibrated RadonEye Pro equipment.',
-    body: [],
-    title: 'Radon Testing | Spokane Blower Doors',
-    description:
-      'Radon testing over a 48-hour test using calibrated RadonEye Pro equipment. North Idaho and Eastern Washington. 509-903-8595.',
-  },
-  {
     slug: 'energy-efficiency-consultation',
     name: 'Energy Efficiency Consultation',
     cardText:
@@ -166,5 +156,32 @@ export const services: Service[] = [
     title: 'Energy Efficiency Consultation | Spokane Blower Doors',
     description:
       'Energy consultation for builders from framing to final: code compliance planning and pre-drywall checks. 509-903-8595.',
+  },
+  {
+    slug: 'radon-testing',
+    name: 'Radon Testing',
+    cardText:
+      'Radon testing over a 48-hour test period using calibrated RadonEye Pro equipment, with a clear report compared against the EPA action level of 4 pCi/L.',
+    short:
+      'Radon is a naturally occurring radioactive gas that seeps up from the soil and into homes through foundation cracks, slab gaps, sump pits and crawlspaces. You can’t see it, smell it or taste it, so testing is the only way to know if your home has a problem.',
+    body: [
+      'Why it matters: radon is the leading cause of lung cancer among non-smokers and the second leading cause overall. The Inland Northwest is a known high-radon area, and levels can vary a lot from one house to the next, even on the same street. New homes, old homes, homes with basements and homes without can all have elevated levels.',
+      'Building new? A radon test is required. Spokane, Stevens and Pend Oreille counties are designated high-radon areas. A radon test is required on new homes there before a Certificate of Occupancy can be issued.',
+      'We perform radon testing over a 48-hour test period using calibrated RadonEye Pro equipment.',
+    ],
+    expectHeading: 'What we do',
+    expect: [
+      'Place a professional radon monitor in the lowest livable level of your home.',
+      'Collect continuous readings over the testing period.',
+      'Give you a clear report with your average radon level and how it compares to the EPA action level of 4 pCi/L.',
+      'Explain your next steps if your levels are high.',
+    ],
+    closing: [
+      'Whether you’re building, buying, selling, or just want peace of mind for your family, a radon test is a straightforward way to know the air you breathe every day.',
+      'Schedule your radon test today.',
+    ],
+    title: 'Radon Testing | Spokane Blower Doors',
+    description:
+      'Radon testing over a 48-hour period with calibrated RadonEye Pro equipment. Results compared to the EPA action level of 4 pCi/L. 509-903-8595.',
   },
 ];
